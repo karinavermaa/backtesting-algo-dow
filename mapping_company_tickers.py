@@ -1,0 +1,252 @@
+
+company_ticker_mapping = {
+    # Current DJIA Components
+    '3M Company': 'MMM',
+    'The Goldman Sachs Group Inc.': 'GS',
+    'Nvidia Corporation': 'NVDA',
+    'Amazon.com Inc.': 'AMZN',
+    'The Home Depot Inc.': 'HD',
+    'The Procter  Gamble Company': 'PG',
+    'American Express Company': 'AXP',
+    'Honeywell International Inc.': 'HON',
+    'Salesforce Inc.': 'CRM',
+    'Amgen Inc.': 'AMGN',
+    'International Business Machines Corporation': 'IBM',
+    'The Sherwin-Williams Company': 'SHW',
+    'Apple Inc.': 'AAPL',
+    'Johnson  Johnson': 'JNJ',
+    'The Travelers Companies Inc.': 'TRV',
+    'The Boeing Company': 'BA',
+    'JPMorgan Chase  Co.': 'JPM',
+    'UnitedHealth Group Incorporated': 'UNH',
+    'Caterpillar Inc.': 'CAT',
+    'McDonalds Corporation': 'MCD',
+    'Verizon Communications Inc.': 'VZ',
+    'Chevron Corporation': 'CVX',
+    'Merck  Co. Inc.': 'MRK',
+    'Visa Inc.': 'V',
+    'Cisco Systems Inc.': 'CSCO',
+    'Microsoft Corporation': 'MSFT',
+    'Walmart Inc.': 'WMT',
+    'The Coca-Cola Company': 'KO',
+    'Nike Inc.': 'NKE',
+    'The Walt Disney Company': 'DIS',
+    
+    # Recent Former DJIA Components
+    'Dow Inc.': 'DOW',
+    'Intel Corporation': 'INTC',
+    'Salesforce Inc.  formerly salesforce.com inc.': 'CRM',
+    'Walgreens Boots Alliance Inc.': 'WBA',
+    'Pfizer Inc.': 'PFE',
+    'Raytheon Technologies Corporation': 'RTX',
+    'Exxon Mobil Corporation': 'XOM',
+    'General Electric Company': 'GE',
+    'United Technologies Corporation': 'UTX',  # Now part of RTX
+    'DowDuPont Inc.': 'DWDP',  # Split into DOW, DD, CTVA
+    'Walmart Inc. formerly Wal-Mart Stores Inc.': 'WMT',
+    'DowDuPont Inc.  formerly E.I. du Pont de Nemours  Company': 'DD',
+    'Wal-Mart Stores Inc.': 'WMT',
+    'E.I. du Pont de Nemours  Company': 'DD',
+    'UnitedHealth Group Inc.': 'UNH',
+    
+    # Historical DJIA Components (Acquired/Merged)
+    'ATT Inc.': 'T',
+    'ATT Corporation': 'T',
+    'ATT Inc.  formerly SBC Communications Inc.': 'T',
+    'American Telephone and Telegraph Company': 'T',
+    'SBC Communications Inc.': 'SBC',  # Acquired by AT&T
+    'Hewlett-Packard Company': 'HPQ',
+    'Bank of America Corporation': 'BAC',
+    'Alcoa Inc.': 'AA',
+    'Kraft Foods Inc.': 'KFT',  # Split into KHC and MDLZ
+    'Citigroup Inc.': 'C',
+    'General Motors Corporation': 'GM',
+    'American International Group Inc.': 'AIG',
+    'Altria Group Incorporated': 'MO',
+    'Honeywell International': 'HON',
+    'Altria Group Incorporated  formerly Philip Morris Companies Inc.': 'MO',
+    'Philip Morris Companies Inc.': 'MO',
+    'Eastman Kodak Company': 'KODK',
+    '3M Company  formerly Minnesota Mining  Manufacturing Company': 'MMM',
+    'Minnesota Mining  Manufacturing Company': 'MMM',
+    'Exxon Mobil Corporation  formerly Exxon Corporation': 'XOM',
+    'Exxon Corporation': 'XOM',
+    'JPMorgan Chase  Co.  formerly J.P. Morgan  Co.': 'JPM',
+    'J.P. Morgan  Co.': 'JPM',
+    'J.P. Morgan  Company': 'JPM',
+    'Honeywell International  formerly AlliedSignal Incorporated': 'HON',
+    'AlliedSignal Incorporated': 'ALD',
+    'Allied-Signal Incorporated': 'ALD',
+    'International Paper Company': 'IP',
+    'Alcoa Inc.  formerly Aluminum Company of America': 'AA',
+    'Aluminum Company of America': 'AA',
+    'Citigroup Inc.  formerly Travelers Inc.': 'C',
+    'Travelers Inc.': 'TRV',
+    'Goodyear Tire and Rubber Company': 'GT',
+    'Sears Roebuck  Company': 'SHLD',  # Bankrupt
+    'Union Carbide Corporation': 'UK',  # Acquired by Dow
+    'Chevron Corporation  formerly Standard Oil Co. of California': 'CVX',
+    'Standard Oil Co. of California': 'CVX',
+    'Texaco Incorporated': 'TX',  # Acquired by Chevron
+    'Bethlehem Steel Corporation': 'BS',  # Bankrupt
+    'F. W. Woolworth Company': 'Z',  # Became Foot Locker
+    'Inco Limited': 'N',  # Acquired by Vale
+    'American Tobacco Company B shares': 'AMTBB',  # Historical
+    'USX Corporation  formerly United States Steel Corporation': 'X',
+    'United States Steel Corporation': 'X',
+    'Westinghouse Electric Corporation': 'WX',  # Acquired/split
+    'Navistar International Corporation  formerly International Harvester Company': 'NAV',
+    'International Harvester Company': 'IH',
+    
+    # Historical Companies (Many no longer exist as public entities)
+    'General Foods Corporation': 'GF',  # Acquired by Philip Morris
+    'American Can Company': 'AC',  # Privatized
+    'Owens-Illinois Inc.': 'O-I',
+    'Inco Limited  formerly International Nickel Company Ltd.': 'N',
+    'International Nickel Company Ltd.': 'N',
+    'Johns-Manville Corporation': 'JM',  # Bankrupt due to asbestos
+    'Esmark Corporation  formerly Swift  Company': 'ESM',
+    'Swift  Company': 'SW',
+    'United Technologies Corporation  formerly United Aircraft Corporation': 'UTX',
+    'United Aircraft Corporation': 'UAC',
+    'Allied Chemical and Dye Corporation': 'ACD',
+    'Allied Chemical Corporation': 'ACD',
+    'Allied Chemical Corporation  formerly Allied Chemical and Dye Corporation': 'ACD',
+    'Texaco Incorporated  formerly The Texas Company': 'TX',
+    'The Texas Company': 'TX',
+    'Anaconda Copper Mining Company': 'ANAC',  # Acquired
+    'American Smelting  Refining Company': 'ASR',  # Became ASARCO
+    'Corn Products Refining Company': 'CP',
+    'National Distillers Products Corporation': 'ND',
+    'National Steel Corporation': 'NS',
+    'Loews Theatres Incorporated': 'LTR',  # Part of Loews Corp
+    'Nash Motors Company': 'NASH',  # Became part of AMC
+    'Borden Inc.': 'BN',
+    'United Aircraft and Transport Corporation': 'UATC',
+    'International Shoe Company': 'IS',
+    'Drug Incorporated': 'DRUG',
+    'Hudson Motor Car Company': 'HMC',
+    'Texas Gulf Sulphur Company': 'TGS',
+    'Liggett  Myers Tobacco Company': 'LM',
+    'Mack Trucks Inc.': 'MACK',
+    'National Cash Register Company': 'NCR',
+    'Paramount Publix Corporation': 'PAR',
+    'Radio Corporation of America': 'RCA',  # Acquired by GE
+    'General Railway Signal Company': 'GRS',
+    'The American Sugar Refining Company': 'ASR',
+    'B.F. Goodrich Corporation': 'GR',  # Acquired
+    'Atlantic Refining Company': 'ARC',  # Became part of ARCO
+    'Curtiss-Wright Corporation': 'CW',
+    'North American Company': 'NAC',
+    'Wright Aeronautical': 'WA',
+    'Postum Incorporated': 'POST',  # Became General Foods
+    'General Foods Corporation  formerly Postum Incorporated': 'GF',
+    'Paramount Publix Corporation  formerly Paramount Famous Lasky Corporation': 'PAR',
+    'Paramount Famous Lasky Corporation': 'PAR',
+    'Victor Talking Machine Company': 'VIC',  # Became part of RCA
+    'United Drug Stores': 'UDS',
+    'American Car and Foundry Company': 'ACF',
+    'United States Rubber Company': 'USR',  # Became Uniroyal
+    'American Locomotive Company': 'ALO',  # ALCO
+    'Western Union Company': 'WU',
+    'Remington Typewriter Company': 'REM',
+    'Kennecott Mines Company': 'KCC',  # Kennecott
+    'United States Realty and Construction Company': 'USR',
+    'Studebaker Corporation': 'STUD',
+    'The Baldwin Locomotive Works': 'BLW',
+    'Republic Iron and Steel Company': 'RIS',
+    'Utah Copper Company': 'UC',
+    'Central Leather Company': 'CL',
+    'The American Beet Sugar  7': 'ABS',
+    'The Peoples Gas Light and Coke Company': 'PGL',
+    'National Lead Company': 'NL',
+    'United States Steel Corporation Preferred': 'X-PR',
+    'Amalgamated Copper Mining Company': 'ACM',
+    'United States Rubber Company First Preferred': 'USR-PR',
+    'Colorado Fuel and Iron Company': 'CFI',
+    'The United States Leather Company Preferred': 'USL-PR',
+    'International Paper Company Preferred': 'IP-PR',
+    'Continental Tobacco Company': 'CT',
+    'The American Cotton Oil Company': 'ACO',
+    'Federal Steel Company': 'FS',
+    'American Steel  Wire Co.': 'ASW',
+    'Pacific Mail Steamship Company': 'PMSS',
+    'The Laclede Gas Company': 'LG',
+    'Standard Rope  Twine Co.': 'SRT',
+    'American Spirits Manufacturing Co.': 'ASM',
+    'American Tobacco Company': 'ATC',
+    'Peoples Gas': 'PGL',
+    'Chicago Gas Light and Coke Company': 'CGL',
+    'United States Cordage Company Preferred': 'USC-PR',
+    'American Spirits Manufacturing Co.  formerly Distilling  Cattle Feeding Co.': 'ASM',
+    'Distilling  Cattle Feeding Co.': 'DCF',
+    
+    # Historical Railroad Companies
+    'Chicago Rock Island and Pacific Railroad': 'CRIP',
+    'Missouri Pacific Railroad': 'MP',
+    'Chicago Burlington and Quincy Railroad': 'CBQ',
+    'Delaware  Hudson Canal': 'DH',
+    'Northern Pacific Railway Preferred': 'NP-PR',
+    'Chicago Milwaukee and St. Paul Railroad': 'CMSP',
+    'Delaware Lackawanna and Western Railroad': 'DLW',
+    'Union Pacific Railroad': 'UP',
+    'Chicago and North Western Railway': 'CNW',
+    'Louisville and Nashville Railroad': 'LN',
+    'The Western Union Telegraph Company': 'WU',
+    'Chicago Milwaukee  St. Paul Railroad': 'CMSP',
+    'Lake Shore Railway': 'LS',
+    'Northern Pacific Preferred': 'NP-PR',
+    'Chicago  North Western Railway': 'CNW',
+    'Louisville  Nashville Railroad': 'LN',
+    'Delaware  Hudson Canal': 'DH',
+    'Missouri Pacific Railroad': 'MP',
+    'Union Pacific Railroad': 'UP',
+    'Delaware Lackawanna  Western Railroad': 'DLW',
+    'New York Central Railroad': 'NYC',
+    'Central Pacific Railroad': 'CP',
+    'Central Railroad of New Jersey': 'CNJ',
+    'Chicago  North Western Railway Company': 'CNW',
+    'Missouri Pacific Railroad Company': 'MP',
+    'Chicago Milwaukee  St. Paul Rail Road Company': 'CMSP',
+    'Delaware Lackawanna  Western Railroad Company': 'DLW',
+    'New York Central Railroad Company': 'NYC',
+    'Union Pacific Railroad Company': 'UP',
+    'Lake Shore Railway Company': 'LS',
+    'Northern Pacific Railway Company Preferred': 'NP-PR',
+    'Louisville  Nashville Railroad Company': 'LN',
+    'Tennessee Coal Iron and Railroad Company': 'TCI',
+    
+    # Special cases and variations
+    'nan': None,  # Handle NaN values
+    'Mack Trucks Inc. ex-stock dividend': 'MACK',
+    'Mack Trucks Inc. stock dividend': 'MACK',
+    'Standard Oil Co. California6': 'CVX',
+    'The American Beet Sugar  7': 'ABS',
+    'National Distillers Products Corporation5': 'ND',
+    'American Can': 'AC',
+    'United Drug Stores': 'UDS',
+    'Peoples Gas': 'PGL',
+    'Standard Oil Co. California': 'CVX',
+    'Standard Oil Co. of New Jersey': 'XOM',  # Became Exxon
+    'Exxon Corporation  formerly Standard Oil Co. of New Jersey': 'XOM',
+    'Amalgamated Copper Mining Company formerly Amalgamated Copper Mining Company': 'ACM',
+    'Anaconda Copper Mining Company formerly Amalgamated Copper Mining Company': 'ANAC',
+    'ATT Corporation  formerly American Telephone and Telegraph Company': 'T',
+    'Westinghouse Electric': 'WX',
+    'General Electric Company': 'GE'
+}
+
+# Additional mapping for alternative company name formats
+alternative_names = {
+    'Minnesota Mining & Manufacturing Company': 'MMM',
+    'Procter & Gamble': 'PG',
+    'Johnson & Johnson': 'JNJ',
+    'Merck & Co.': 'MRK',
+    'DuPont': 'DD',
+    'AT&T': 'T',
+    'Hewlett Packard': 'HPQ',
+    'General Motors': 'GM',
+    'United States Steel': 'X',
+    'American International Group': 'AIG',
+    'Philip Morris': 'MO'
+}
